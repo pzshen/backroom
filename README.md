@@ -54,7 +54,7 @@ Linux/macOS 也可选择用系统自带的 GLFW（自动优先使用）。
  GLFW 3.4 源码已随包附带（third_party/glfw），CMake 会自动把它一起编译，
 
 1. 安装 Visual Studio 2022 Community，勾选「使用 C++ 的桌面开发」工作负载。
-2. 安装老师环境包里的 `cmake-4.x_64.msi`（安装时勾选 Add CMake to PATH）。
+2. 安装环境包里的 `cmake-4.x_64.msi`（安装时勾选 Add CMake to PATH）。
 3. 解压本项目，**双击 `build_windows.bat`**，等待编译完成。
 4. 运行 `build\Release\backrooms.exe`（shaders 已自动复制到 exe 旁边）。
 
