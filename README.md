@@ -52,7 +52,6 @@ Linux/macOS 也可选择用系统自带的 GLFW（自动优先使用）。
 ### Windows（推荐：VS2022 + CMake，最简单）
 
  GLFW 3.4 源码已随包附带（third_party/glfw），CMake 会自动把它一起编译，
-**不需要**再手动下载/配置老师环境包里的 glfw、glad、glm。
 
 1. 安装 Visual Studio 2022 Community，勾选「使用 C++ 的桌面开发」工作负载。
 2. 安装老师环境包里的 `cmake-4.x_64.msi`（安装时勾选 Add CMake to PATH）。
